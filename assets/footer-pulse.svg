@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="46" viewBox="0 0 1000 46" role="img" aria-labelledby="ft-title">
+<title id="ft-title">Fernando Roque · Vitória da Conquista, Bahia</title>
+<style>
+  .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+  .pulseL { stroke-dasharray: 85 400; animation: goLeft 3.6s linear infinite; }
+  .pulseR { stroke-dasharray: 85 400; animation: goRight 3.6s linear infinite; }
+  @keyframes goLeft { from { stroke-dashoffset: 0; } to { stroke-dashoffset: 485; } }
+  @keyframes goRight { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -485; } }
+  @media (prefers-reduced-motion: reduce) { .pulseL,.pulseR { animation: none; } }
+</style>
+<rect width="1000" height="46" fill="none"/>
+<!-- Circuit trace divider -->
+<line x1="20" y1="14" x2="484" y2="14" stroke="#242038" stroke-width="1.5"/>
+<line x1="516" y1="14" x2="980" y2="14" stroke="#242038" stroke-width="1.5"/>
+<path class="pulseL" d="M484 14H20" fill="none" stroke="#8B5CF6" stroke-width="2" stroke-linecap="round"/>
+<path class="pulseR" d="M516 14H980" fill="none" stroke="#8B5CF6" stroke-width="2" stroke-linecap="round"/>
+
+<!-- Center precision diamond node -->
+<polygon points="500,7 507,14 500,21 493,14" fill="#8B5CF6">
+  <animate attributeName="opacity" values="0.6;1;0.6" dur="2.4s" repeatCount="indefinite"/>
+</polygon>
+<text x="500" y="38" text-anchor="middle" class="mono" font-size="11.5" fill="#8B949E" letter-spacing="1.1">FERNANDO ROQUE   ·   VITÓRIA DA CONQUISTA, BAHIA</text>
+</svg>

@@ -1,12 +1,12 @@
 <p align="center">
   <img src="assets/poster.png" width="100%" alt="Fernando Roque — Engenharia Elétrica @ IFBA, Automação, Sistemas com IA e Faixa Roxa de Jiu-Jitsu. Pôster técnico monocromático com destaque seletivo na faixa roxa." />
-  <img src="assets/signal.svg" width="100%" alt="loop { sense(); adapt(); execute(); } // automation · ai · bjj — barra de telemetria animada." />
+  <img src="assets/signal.svg" width="100%" alt="Console animado de telemetria, espectro DSP e resposta ao degrau PID — Fernando Roque." />
 </p>
 
 <p align="center">
   <a href="https://github.com/Fernando-Roque-Original?tab=repositories">Repositórios</a> &nbsp; / &nbsp;
   <a href="#projetos">Projetos</a> &nbsp; / &nbsp;
-  <a href="#hackathons">Hackathons &amp; Formação</a> &nbsp; / &nbsp;
+  <a href="#hackathons-pesquisa-e-formação">Hackathons &amp; Formação</a> &nbsp; / &nbsp;
   <a href="https://echoes-cyan.vercel.app">ECHOES (NASA Live ↗)</a>
 </p>
 
@@ -38,7 +38,6 @@ Offline GRPO em GPUs H200 com verificadores determinísticos de segurança para 
 
 <br>
 
-<a id="hackathons"></a>
 ### Hackathons, pesquisa e formação
 
 - **NASA Space Apps Challenge** — certificado *Galactic Problem Solver* com o projeto 3D interativo **ECHOES — After the Signal**.
@@ -49,6 +48,10 @@ Offline GRPO em GPUs H200 com verificadores determinísticos de segurança para 
 <br>
 
 ### Ferramentas e domínios
+
+<p align="center">
+  <img src="assets/stack-hud.svg" width="100%" alt="Matriz animada de domínios: Software e IA, Automação e Controle, Jiu-Jitsu Faixa Roxa." />
+</p>
 
 **Software, IA e automação de fluxos**  
 `Python` · `Django / FastAPI` · `TypeScript` · `Three.js / WebGL` · `Node.js` · `Electron` · `n8n & APIs REST` · `Docker` · `Post-Training / RL`
@@ -61,6 +64,6 @@ Offline GRPO em GPUs H200 com verificadores determinísticos de segurança para 
 
 <br>
 
----
-
-<p align="center"><sub>Fernando Roque &nbsp; · &nbsp; Vitória da Conquista, Bahia</sub></p>
+<p align="center">
+  <img src="assets/footer-pulse.svg" width="100%" alt="Fernando Roque · Vitória da Conquista, Bahia" />
+</p>
