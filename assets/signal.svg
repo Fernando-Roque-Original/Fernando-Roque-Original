@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="86" viewBox="0 0 1000 86" role="img" aria-labelledby="title">
+<title id="title">loop { sense(); adapt(); execute(); } // automation · ai · bjj</title>
+<style>
+.cursor{animation:blink 1.3s steps(1,end) infinite}
+.scan{animation:scan 8s linear infinite}
+.pulse{animation:pulse 3.2s ease-in-out infinite}
+@keyframes blink{50%{opacity:0}}
+@keyframes scan{to{stroke-dashoffset:-1000}}
+@keyframes pulse{0%,100%{opacity:.78}50%{opacity:1}}
+@media(prefers-reduced-motion:reduce){.cursor,.scan,.pulse{animation:none}}
+</style>
+<rect width="1000" height="86" fill="#07070B"/>
+<rect x="0" y="0" width="4" height="86" fill="#7C3AED"/>
+<text x="24" y="49" fill="#F2F2FA" font-size="20" font-family="ui-monospace,SFMono-Regular,Consolas,monospace">loop { sense(); adapt(); execute(); } <tspan fill="#A78BFA">// automation · ai · bjj</tspan></text>
+<rect class="cursor" x="782" y="30" width="11" height="23" fill="#8B5CF6"/>
+<g class="pulse" transform="translate(894,32)">
+  <rect x="0" y="0" width="80" height="18" rx="1" fill="#6D28D9" stroke="#C4B5FD" stroke-opacity="0.45" stroke-width="1"/>
+  <rect x="54" y="1" width="18" height="16" fill="#101016"/>
+  <line x1="4" y1="5" x2="50" y2="5" stroke="#DDD6FE" stroke-opacity="0.35" stroke-width="1"/>
+  <line x1="4" y1="13" x2="50" y2="13" stroke="#DDD6FE" stroke-opacity="0.35" stroke-width="1"/>
+</g>
+<path d="M0 79H1000" stroke="#1E1B2E" stroke-width="1.5"/>
+<path class="scan" d="M0 79H1000" stroke="#8B5CF6" stroke-width="2" stroke-dasharray="120 880"/>
+</svg>
