@@ -22,11 +22,14 @@ Uno a base de engenharia (controle, CLPs, eletrônica e sistemas embarcados) com
 
 ### Projetos
 
+**[Agente Modular ↗](https://github.com/Fernando-Roque-Original/agente-modular)** · `TypeScript · 0 runtime deps · 705 testes`  
+Núcleo de execução para agentes que transforma intenção em recibo verificável — gate de 8 portões, aprovação por digest pós-execução e journal durável em cadeia de hash.
+
 **[ECHOES — After the Signal ↗](https://github.com/Fernando-Roque-Original/ECHOES)** · `NASA Space Apps Challenge`  
 Museu espacial interativo em 3D (TypeScript, Three.js e WebGL) sobre o rover Opportunity em Marte com modelos e dados oficiais NASA/JPL. [Abrir live ↗](https://echoes-cyan.vercel.app)
 
-**[Roquetify PC ↗](https://github.com/Fernando-Roque-Original/roquetify-pc)**  
-Console acústico desktop em Electron e Node ESM, com espectro radial, equalização local e pipeline FFmpeg embarcado.
+**[Ecossistema Roquetify — Desktop & Android](https://github.com/Fernando-Roque-Original/roquetify-pc)** · [PC (Electron) ↗](https://github.com/Fernando-Roque-Original/roquetify-pc) · [Android Completo (`libnode.so`) ↗](https://github.com/Fernando-Roque-Original/roquetify-normal-celular) · [Android Lite (100% Java) ↗](https://github.com/Fernando-Roque-Original/roquetify-lite-celular)  
+Console acústico multiplataforma em paridade SHA-256: desktop com pipeline FFmpeg, edição Android com runtime Node.js ESM embarcado e edição ultraleve 100% Java puro (`0` bibliotecas `.so` nativas e encoder MP3 LAME embarcado).
 
 **[Controle Fuzzy em Robótica Móvel ↗](https://github.com/Fernando-Roque-Original/fuzzy-robotica-desvio-obstaculos)**  
 Sistema de inferência fuzzy Mamdani para navegação autônoma e desvio de obstáculos em robótica móvel.
@@ -54,7 +57,7 @@ Offline GRPO em GPUs H200 com verificadores determinísticos de segurança para 
 </p>
 
 **Software, IA e automação de fluxos**  
-`Python` · `Django / FastAPI` · `TypeScript` · `Three.js / WebGL` · `Node.js` · `Electron` · `n8n & APIs REST` · `Docker` · `Post-Training / RL`
+`Python` · `Django / FastAPI` · `TypeScript` · `Java (Android)` · `Three.js / WebGL` · `Node.js` · `Electron` · `n8n & APIs REST` · `Docker` · `Post-Training / RL`
 
 **Automação industrial, controle e hardware**  
 `CLP (Ladder / ST / FBD)` · `Siemens TIA Portal` · `CODESYS` · `Factory I/O` · `Controle & Lógica Fuzzy` · `C / C++` · `VHDL`
